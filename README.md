@@ -32,6 +32,6 @@ Rebuilding the music with `tools/score.py` needs Python with `mido` and `numpy`,
 
 ## Artwork and licences
 
-Rosalind is a still placeholder here. The version with her animated picture is not included, because that picture is another artist's work. Any character can be replaced in Settings, under Your own artwork.
+Rosalind's picture (`art/rosalind*`) is based on third-party artwork that was not made for this project. All rights stay with its artist, and nothing here grants permission to reuse it. Any character can be replaced in Settings, under Your own artwork.
 
 The Alegreya, Alegreya SC and Grenze Gotisch fonts are under the SIL Open Font License; the texts are in `fonts/`.

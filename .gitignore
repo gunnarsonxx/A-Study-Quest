@@ -1,6 +1,2 @@
 node_modules/
 __pycache__/
-# the animated Rosalind is built from a third-party picture: kept out of this public repository
-art/rosalind_shut.webp
-art/rosalind_map.png
-tools/rosalind_source.webp
