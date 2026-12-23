@@ -1,4 +1,4 @@
-land({name:'The Blightmarch',domain:'Hardware & Network Troubleshooting',weight:28,bg:'bg_l4',boss:'blight',bossName:'The Blight, Hydra of Faults',hp:740,shield:8,relic:['Fang of the Hydra','Proof that every fault has a cause. +1 heart.'],color:'#ff7a86',
+land({name:'The Blightmarch',domain:'Hardware & Network Troubleshooting',weight:28,bg:'bg_l4',boss:'blight',bossName:'The Blight, Hydra of Faults',hp:740,shield:8,relic:['Fang of the Hydra','Proof that every fault has a cause. +18 health for all.'],color:'#ff7a86',
  dark:'Everything here fails: engines, towers, glass and voices. Healers of machines came before you. None wrote down what they learned.',
  lit:'The march is quiet. The machines run. And on a stone by the road, every fault and its cure is written, for those who come after.',
  intro:['Until now you have learned what things are. Here you must learn what is wrong with them.','The Blight has many heads. Cut one symptom without finding the cause, and it grows back.','It is the largest part of the Trial. Do not guess. We will work by method, always.'],

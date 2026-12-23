@@ -1,4 +1,4 @@
-land({name:'The Webwood',domain:'Networking',weight:23,bg:'bg_l1',boss:'arachnet',bossName:'Arachnet, Queen of Threads',hp:420,shield:6,relic:['Thread of the Weaver','It hums when a signal passes. +1 heart.'],color:'#6df0a4',
+land({name:'The Webwood',domain:'Networking',weight:23,bg:'bg_l1',boss:'arachnet',bossName:'Arachnet, Queen of Threads',hp:420,shield:6,relic:['Thread of the Weaver','It hums when a signal passes. +18 health for all.'],color:'#6df0a4',
  dark:'Four signal towers stand in the Webwood. Not one can hear another. Messages leave and never arrive.',
  lit:'Green fire crosses from tower to tower. The threads carry voices again, and the Webwood remembers every name.',
  intro:['Every tower in the Webwood is tied to every other by threads. We call it a network.','Arachnet did not cut the threads. She did something crueller: she tangled them, so messages knock at the wrong doors and names point nowhere.','This land is worth nearly a quarter of the Trial. We will walk it slowly, and you will leave able to hear the web.'],

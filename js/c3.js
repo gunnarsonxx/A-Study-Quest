@@ -1,4 +1,4 @@
-land({name:'The Nimbus Reach',domain:'Virtualization & Cloud',weight:11,bg:'bg_l3',boss:'nimbus',bossName:'Nimbus, Lich of Many Vessels',hp:580,shield:7,relic:['Vessel of the Lich','Something small and kind lives in it now. +1 heart.'],color:'#b3aeff',
+land({name:'The Nimbus Reach',domain:'Virtualization & Cloud',weight:11,bg:'bg_l3',boss:'nimbus',bossName:'Nimbus, Lich of Many Vessels',hp:580,shield:7,relic:['Vessel of the Lich','Something small and kind lives in it now. +18 health for all.'],color:'#b3aeff',
  dark:'The sky-citadels drift apart. Souls are bound in vessels that no one remembers making, and nobody knows who rules what.',
  lit:'The citadels are joined by bridges of light. Every vessel has a name, a keeper and a purpose.',
  intro:['Here one engine may dream that it is many. We call each dream a virtual machine.','Nimbus learned the trick too well. He poured himself into a hundred vessels, and lost track of which was him.','It is the smallest part of the Trial, but do not be careless. Its questions turn on single words.'],

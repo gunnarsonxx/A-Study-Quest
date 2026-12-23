@@ -1,4 +1,4 @@
-land({name:'Emberforge',domain:'Hardware',weight:25,bg:'bg_l2',boss:'ferrum',bossName:'Ferrum, the Unfinished',hp:540,shield:7,relic:['Ember of the First Forge','Warm, and never burns you. +1 heart.'],color:'#ff9a4a',
+land({name:'Emberforge',domain:'Hardware',weight:25,bg:'bg_l2',boss:'ferrum',bossName:'Ferrum, the Unfinished',hp:540,shield:7,relic:['Ember of the First Forge','Warm, and never burns you. +18 health for all.'],color:'#ff9a4a',
  dark:'The great forges are cold. Half-built machines stand in rows, their parts mismatched, waiting for a hand that knows them.',
  lit:'Hammers ring again. Every machine in Emberforge wakes when it is called, and runs cool.',
  intro:['In Emberforge they build the machines on which all other lands depend.','Ferrum was the masterwork: a colossus assembled in haste, by smiths who guessed which part fits which. He woke wrong, and he has been angry ever since.','You have built a machine before. Good. Now learn why it worked.'],

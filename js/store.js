@@ -1,6 +1,6 @@
 /* Save data: localStorage first, the artifact's private per-user database when there is one. */
 const KEY='aplus-quest-save',now=()=>Date.now();
-const fresh=()=>({v:1,name:'',cls:'',form:'m',xp:0,gold:0,quests:{},bosses:{},facts:{},talents:{},oath:'',gear:{},owned:{},potions:1,trials:[],seen:{},run:null,exam:null,resetAt:0,at:0});
+const fresh=()=>({v:1,name:'',cls:'',form:'m',xp:0,gold:0,quests:{},bosses:{},facts:{},talents:{},oath:'',gear:{},owned:{},potions:1,trials:[],seen:{},run:null,exam:null,land:0,hp:{},sp:{},resetAt:0,at:0});
 const PREF={timing:true,music:true,sfx:true,motion:true,speed:'normal',vol:.7};
 const Store={
  s:fresh(),pref:{...PREF},db:null,cloud:'local',ready:false,busy:false,dirty:false,
@@ -17,7 +17,7 @@ const Store={
   for(const k in o(r.bosses))if(LANDS[k])f.bosses[k]=n(r.bosses[k],1e14)||1;
   for(const k in o(r.facts))if(ITEM[k]){const x=o(r.facts[k]);f.facts[k]={r:n(x.r),w:n(x.w),s:n(x.s,20),t:n(x.t,1e14),m:n(x.m,2)}}
   for(const c in CLASSES){const t=o(o(r.talents)[c]);f.talents[c]={};for(const k in t)if(/^[0-2][0-2]$/.test(k)&&t[k])f.talents[c][k]=1}
-  f.oath=OATHS[r.oath]?r.oath:'';for(const k in o(r.owned))if(GEAR[k])f.owned[k]=1;
+  f.land=n(r.land,4)|0;for(const h of['hp','sp'])for(const c in CLASSES)if(o(r[h])[c]!=null)f[h][c]=n(r[h][c],1);if(f.bosses&&f.land&&!f.bosses[f.land-1])f.land=0;f.oath=OATHS[r.oath]?r.oath:'';for(const k in o(r.owned))if(GEAR[k])f.owned[k]=1;
   for(const k in o(r.gear))if(GEAR[r.gear[k]]&&['weapon','armour','charm'].includes(k.split(':')[0]))f.gear[k]=r.gear[k];
   for(const k in o(r.seen))if(/^[\w:]{1,30}$/.test(k))f.seen[k]=1;
   if(Array.isArray(r.trials))f.trials=r.trials.slice(-30).map(t=>({at:n(t.at,1e14),score:n(t.score,900),n:n(t.n,90),right:n(t.right,90),dom:(Array.isArray(t.dom)?t.dom:[]).slice(0,5).map(d=>[n(d&&d[0],90),n(d&&d[1],90)])}));

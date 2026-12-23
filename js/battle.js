@@ -1,5 +1,6 @@
 /* Turn: read the foe's intent, pick one of two topics, set Boost and Guard, answer. */
-const Battle={
+/* the simple one-hero fight, kept for devices without WebGL */
+const BattleList={
  start(kind,li){const L=LANDS[li],boss=kind=='boss',k=stats();if(!landOpen(li)||(boss&&qDone(li)<L.quests.length))return;Review.on=false;
   const B=this.b={kind,li,L,boss,k,id:boss?L.boss:'wraith',name:boss?L.bossName:'Wraith of '+L.name,max:boss?Math.round(L.hp*1.15):110+li*35,sh:boss?L.shield:3,hearts:k.hearts,bp:k.bp,boost:0,guard:false,turn:0,broken:0,streak:0,asked:new Set(),phase:1,
    shields:k.shields,heal:k.heal,banish:k.banish,fire:k.fire,skip:k.skip,eye:k.eye,hint:k.hint,last:k.last,fired:false,veng:false,snared:false,right:0,wrong:0,missed:[],xp:0};

@@ -8,7 +8,7 @@ const LANDS=[];
 const land=o=>{o.quests=[];LANDS.push(o)};
 const quest=(id,title,face,name,obj,hook,facts,x)=>LANDS[LANDS.length-1].quests.push({id,title,face,name,obj,hook,facts,...x});
 
-land({name:'Glasshaven',domain:'Mobile Devices',weight:13,bg:'bg_l0',boss:'vitrion',bossName:'Vitrion, the Hollow Pane',hp:300,shield:5,relic:['Shard of the First Pane','A sliver of living glass. +1 heart.'],color:'#6fd8ee',
+land({name:'Glasshaven',domain:'Mobile Devices',weight:13,bg:'bg_l0',boss:'vitrion',bossName:'Vitrion, the Hollow Pane',hp:300,shield:5,relic:['Shard of the First Pane','A sliver of living glass. +18 health for all.'],color:'#6fd8ee',
  dark:'The lantern-slates of Glasshaven have gone black. Couriers wander without maps, and healers cannot call for aid.',
  lit:'Blue light burns in every window. The couriers ride again, and every slate in Glasshaven answers its owner.',
  intro:['Glasshaven lived by its slates: small panes of light that carried voices, maps and coin.','Then Vitrion looked into them, and they cracked from the inside. A machine you do not understand is a door left open for things like him.','So we shall understand them. Learn, repair, and he loses his grip pane by pane.'],
